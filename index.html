@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Caliza Sur · Restaurante & Casa de Juego · Recoleta</title>
+<meta name="description" content="Cocina argentina contemporánea de estación en una casona de piedra restaurada del barrio de Recoleta, Buenos Aires.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,300..700;1,300..700&family=Inter:wght@300..600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f7f5f0;--fg:#262019;--gold:#b3925d;--beige:#ede8dd;--dark:#393028;--dk2:#2c251f;--cr:#f5f2ea}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--fg);line-height:1.6}
+h1,h2,h3,.d{font-family:Fraunces,serif;letter-spacing:-.02em;line-height:1.05}
+img{display:block;width:100%;height:100%;object-fit:cover}
+a{color:inherit}
+.wrap{max-width:1400px;margin:0 auto;padding:0 24px}
+@media(min-width:768px){.wrap{padding:0 40px}}
+section{padding:110px 0}
+@media(min-width:768px){section{padding:150px 0}}
+.up{font-size:11px;letter-spacing:.12em;text-transform:uppercase}
+.dim{color:#2620198c}
+.t{color:#262019b3}
+.ts{font-size:14px}
+.mt{margin-top:24px}.mt2{margin-top:40px}
+.lab{display:flex;align-items:center;gap:16px;margin-bottom:32px}
+.lab i{font-family:Fraunces,serif;font-style:italic;color:var(--gold)}
+.lab b{width:40px;height:1px;background:#b3925d80}
+.lab span{color:#2620198c}
+.cols{display:grid;gap:48px}
+@media(min-width:900px){.cols{grid-template-columns:var(--c,1fr 1fr);gap:64px;align-items:var(--a,center)}}
+.ph{position:relative;overflow:hidden}
+.r1610{aspect-ratio:16/10}.r45{aspect-ratio:4/5}.r34{aspect-ratio:3/4}.r43{aspect-ratio:4/3}.r169{aspect-ratio:16/9}
+.h2{font-size:clamp(2.2rem,4.6vw,3.8rem)}
+.h3{font-size:clamp(1.7rem,3vw,2.6rem)}
+.bg{background:var(--beige)}
+.dk{background:var(--dark);color:var(--cr)}
+.dk2{background:var(--dk2);color:var(--cr)}
+.dk .t,.dk2 .t{color:#f5f2eab3}
+.dk .lab span,.dk2 .lab span{color:#f5f2ea99}
+header{position:fixed;top:0;left:0;right:0;z-index:50;transition:.4s}
+header.sc{background:#f7f5f0e6;backdrop-filter:blur(10px);border-bottom:1px solid #2620191a}
+nav{display:flex;align-items:center;justify-content:space-between;height:80px}
+.logo{font-family:Fraunces,serif;font-size:22px;text-decoration:none}
+.logo em{font-weight:300}
+nav>ul{display:none;gap:28px;list-style:none}
+@media(min-width:1024px){nav>ul{display:flex}}
+nav>ul a{font-size:11px;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;color:#262019b3;transition:.3s}
+nav>ul a:hover{color:var(--fg)}
+.mm{display:none}
+@media(max-width:1023px){.mm{display:block;position:relative}}
+.mm summary{list-style:none;cursor:pointer;font-size:22px}
+.mm ul{position:absolute;left:-24px;right:-24px;top:100%;background:var(--bg);border-top:1px solid #2620191a;padding:20px 24px;list-style:none;display:grid;gap:14px}
+.mm a{text-decoration:none;font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:#262019cc}
+.hero{position:relative;height:100svh;min-height:640px;overflow:hidden;display:flex;align-items:flex-end}
+.hero>img{position:absolute;inset:0}
+.hero .sh{position:absolute;inset:0;background:linear-gradient(#0005,#0003,#0009)}
+.hero .wrap{position:relative;padding-bottom:90px;color:var(--cr);width:100%}
+.hero h1{font-size:clamp(3rem,9vw,8.5rem);line-height:.92;color:var(--cr)}
+.hero h1 em{font-weight:300}
+.hero .sub{color:#f5f2eacc;margin-bottom:24px}
+.hero p.tx{max-width:580px;color:#f5f2ead9;margin-top:28px}
+.ln{display:inline-block;font-size:11px;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;border-bottom:1px solid #f5f2ea99;padding-bottom:4px}
+.ln2{font-size:11px;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;color:#f5f2eab3}
+.acts{display:flex;gap:24px;flex-wrap:wrap;margin-top:36px}
+.scroll{position:absolute;bottom:32px;right:40px;color:#f5f2ea99;display:flex;gap:12px;align-items:center}
+.scroll b{width:1px;height:48px;background:#f5f2ea66;animation:pu 2s infinite}
+@keyframes pu{0%,100%{opacity:.4}50%{opacity:1}}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:24px}
+.stats>div{border-left:1px solid #26201933;padding-left:24px}
+.num{font-family:Fraunces,serif;font-size:clamp(2.5rem,5vw,3.8rem);color:var(--gold)}
+.bl{list-style:none;display:grid;gap:14px}
+.bl li{border-top:1px solid #26201933;padding-top:12px}
+.q{font-family:Fraunces,serif;font-style:italic;font-weight:300;font-size:clamp(1.7rem,3.4vw,3rem);line-height:1.1;margin-top:28px}
+.sg{display:grid;gap:1px;background:#f5f2ea1a}
+@media(min-width:640px){.sg{grid-template-columns:1fr 1fr}}
+.sc{background:var(--dark);padding:36px}
+.sc .d{font-size:22px}
+.sc i{color:var(--gold)}
+.sc p{margin-top:14px;font-size:14px;color:#f5f2eab3}
+.g3{display:grid;gap:32px}
+@media(min-width:900px){.g3{grid-template-columns:repeat(3,1fr)}}
+.tag{position:absolute;top:16px;left:16px;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#fff;background:#0005;backdrop-filter:blur(6px);padding:4px 12px}
+.cap{position:absolute;left:0;right:0;bottom:0;padding:20px;background:linear-gradient(#0000,#000a);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:#f5f2eacc}
+.mi{display:flex;gap:16px;align-items:baseline;margin-bottom:24px}
+.mi .pr{color:var(--gold);letter-spacing:.1em}
+.mh{display:flex;align-items:center;gap:16px;margin:0 0 28px}
+.mh h3{font-style:italic;font-size:24px}
+.mh b{flex:1;height:1px;background:#c9bfa8}
+.ov{position:absolute;inset:0;background:linear-gradient(#0000,#0008)}
+.ovc{position:absolute;left:0;bottom:0;padding:40px;max-width:640px;color:#fff;font-family:Fraunces,serif;font-style:italic;font-weight:300;font-size:clamp(1.6rem,3vw,2.8rem);line-height:1.15}
+.inf div{border-top:1px solid #26201933;padding-top:14px;margin-bottom:22px}
+.inf dt{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:#26201980}
+.inf dd{font-family:Fraunces,serif;font-size:18px;margin-top:6px}
+.frm{background:var(--bg);border:1px solid #2620191a;padding:40px}
+.frm label{display:block;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:#2620198c;margin:18px 0 6px}
+.frm input,.frm textarea{width:100%;border:0;border-bottom:1px solid #26201933;background:none;padding:8px 0;font:inherit;color:var(--fg)}
+.frm input:focus,.frm textarea:focus{outline:none;border-color:var(--gold)}
+.row2{display:grid;gap:0 24px}
+@media(min-width:640px){.row2{grid-template-columns:1fr 1fr}}
+.btn{margin-top:24px;background:none;border:0;border-bottom:2px solid var(--fg);padding:0 0 4px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;cursor:pointer;transition:.3s}
+.btn:hover{color:var(--gold);border-color:var(--gold)}
+.faq{border-bottom:1px solid #2620191a}
+.faq summary{display:flex;justify-content:space-between;gap:24px;padding:22px 0;cursor:pointer;list-style:none;font-family:Fraunces,serif;font-size:19px}
+.faq summary::after{content:"▾";color:#26201980;transition:.3s}
+.faq[open] summary::after{transform:rotate(180deg)}
+.faq p{padding-bottom:22px;color:#262019a6;max-width:672px}
+footer{background:var(--dk2);color:#f5f2eacc;padding:80px 0}
+.fg{display:grid;gap:48px}
+@media(min-width:900px){.fg{grid-template-columns:5fr 3fr 4fr}}
+footer h4{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#f5f2ea99;margin-bottom:18px}
+footer ul{list-style:none;display:grid;gap:10px;font-size:14px}
+footer a{text-decoration:none}
+footer a:hover{color:#fff}
+.fb{margin-top:56px;padding-top:28px;border-top:1px solid #f5f2ea1a;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:#f5f2ea80}
+</style>
+</head>
+<body>
+
+<header id="hd">
+  <div class="wrap">
+    <nav>
+      <a class="logo" href="#inicio">Caliza <em>Sur</em></a>
+      <ul>
+        <li><a href="#filosofia">Filosofía</a></li>
+        <li><a href="#lugar">El lugar</a></li>
+        <li><a href="#chef">El chef</a></li>
+        <li><a href="#cocina">Cocina</a></li>
+        <li><a href="#espacios">Espacios</a></li>
+        <li><a href="#galeria">Galería</a></li>
+        <li><a href="#casino">Casino</a></li>
+        <li><a href="#visita">Visita</a></li>
+      </ul>
+      <details class="mm">
+        <summary>☰</summary>
+        <ul>
+          <li><a href="#filosofia">Filosofía</a></li>
+          <li><a href="#lugar">El lugar</a></li>
+          <li><a href="#chef">El chef</a></li>
+          <li><a href="#cocina">Cocina</a></li>
+          <li><a href="#espacios">Espacios</a></li>
+          <li><a href="#galeria">Galería</a></li>
+          <li><a href="#casino">Casino</a></li>
+          <li><a href="#visita">Visita</a></li>
+        </ul>
+      </details>
+    </nav>
+  </div>
+</header>
+
+<section class="hero" id="inicio" style="padding:0">
+  <img src="https://media.base44.com/images/public/6a85b310c654f65b10e0c5c8/44cbe4383_generated_efd7609d.png" alt="Interior arquitectónico del restaurante Caliza Sur en Buenos Aires">
+  <div class="sh"></div>
+  <div class="wrap">
+    <p class="up sub">Recoleta · Buenos Aires · Desde 1998</p>
+    <h1>Cocina de estación<br><em>tallada en piedra.</em></h1>
+    <p class="tx">Un restaurante de autor en una casona de travertino restaurada en el corazón de Recoleta. Producto argentino, fuego lento y una hospitalidad serena que honra el ritmo de cada estación.</p>
+    <div class="acts">
+      <a class="ln" href="#cocina">Descubrir la cocina</a>
+      <a class="ln2" href="#visita">Reservar mesa</a>
+    </div>
+  </div>
+  <div class="scroll up"><span>Desplazar</span><b></b></div>
+</section>
+
+<section id="filosofia">
+  <div class="wrap cols" style="--c:5fr 7fr;--a:start">
+    <div>
+      <div class="lab"><i>01</i><b></b><span class="up">Filosofía</span></div>
+      <h2 class="h2">Lo que la tierra da, sin apuro.</h2>
+      <p class="t mt">Caliza Sur nació de una idea simple: cocinar lo que cada estación ofrece, en el tiempo que cada ingrediente pide. No hay atajos en nuestra cocina, solo fuego, paciencia y el respeto por el productor argentino que cultiva lo que servimos.</p>
+      <p class="t mt">Creemos en una mesa serena, donde el silencio entre plato y plato es parte de la experiencia. Una hospitalidad discreta, sin estridencias, que pone al comensal en el centro de un ritual antiguo hecho contemporáneo.</p>
+    </div>
+    <div>
+      <div class="ph r43"><img src="https://media.base44.com/images/public/6a85b310c654f65b10e0c5c8/2b98f762a_generated_bb7e4cef.png" alt="Detalle de muro de travertino con luz natural"></div>
+      <div class="stats">
+        <div><p class="num">28</p><p class="up dim">Años de cocina de autor en Recoleta</p></div>
+        <div><p class="num">4</p><p class="up dim">Menús de estación renovados al año</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="lugar" class="bg">
+  <div class="wrap cols">
+    <div>
+      <div class="ph r45"><img src="https://media.base44.com/images/public/6a85b310c654f65b10e0c5c8/ca19bf6f0_generated_f9ebf8a1.png" alt="Fachada contemporánea de piedra del edificio en Recoleta"></div>
+      <div class="up dim mt" style="display:flex;justify-content:space-between;gap:24px"><span>Av. Alvear 1850, Recoleta</span><span>Casona de 1912, restaurada en 2019</span></div>
+    </div>
+    <div>
+      <div class="lab"><i>02</i><b></b><span class="up">El lugar</span></div>
+      <h2 class="h2">Una casona de piedra que dialoga con Buenos Aires.</h2>
+      <p class="t mt">El edificio que habitamos fue levantado en 1912 con travertino importado y rejas de hierro forjado, en una de las esquinas más silenciosas de Recoleta. Su restauración, concluida en 2019, preservó los muros originales y los patios interiores, incorporando luz cenital y carpintería de bronceno diseñada por estudios porteños contemporáneos.</p>
+      <p class="t mt">La arquitectura no compite con la cocina: la enmarca. Cada sala es una pausa distinta —más íntima, más luminosa, más nocturna— y el recorrido por la casa forma parte del ritual de sentarse a nuestra mesa.</p>
+      <ul class="bl ts mt2" style="grid-template-columns:1fr 1fr">
+        <li>Tres salas de servicio</li>
+        <li>Patio-jardín con parrilla</li>
+        <li>Cava seca de conservación</li>
+        <li>Salón de juego anexo</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="chef">
+  <div class="wrap cols" style="--c:5fr 7fr;--a:start">
+    <div class="ph r34"><img src="https://media.base44.com/images/public/6a85b310c654f65b10e0c5c8/3bf79d188_generated_e45927b4.png" alt="Chef de Caliza Sur emplatando un plato de autor"></div>
+    <div>
+      <div class="lab"><i>03</i><b></b><span class="up">El chef</span></div>
+      <blockquote class="q">"Cocinar es esperar. Mi trabajo es no apurar lo que ya está bien."</blockquote>
+      <p class="up dim mt">Tomás Echeverría · Chef ejecutivo y fundador</p>
+      <div class="t mt2" style="display:grid;gap:28px" >
+        <p>Formado en cocinas de Mendoza y el norte salteño, Tomás regresó a Buenos Aires con una mirada propia: leer el paisaje argentino desde el producto. Trabajó con productores de quinoa, maíz andino, pacú de río y cordero patagónico antes de abrir Caliza Sur.</p>
+        <p>Su cocina no busca sorprender: busca reconocer. Cada plato es una conversación entre una técnica clásica y un ingrediente que lleva siglos en estas tierras, servido con la sobriedad que el producto merece.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="dk">
+  <div class="wrap">
+    <div class="cols" style="--c:7fr 5fr;--a:end">
+      <div>
+        <div class="lab"><i>04</i><b></b><span class="up">Cocina de estación</span></div>
+        <h2 class="h2" style="font-size:clamp(2.2rem,5vw,4.5rem)">Cuatro menús al año,<br><em style="font-weight:300">ninguno se repite.</em></h2>
+      </div>
+      <p class="t">Renovamos la carta al comenzar cada estación, cuando el mercado nos dice qué está en su mejor momento. No congelamos producto ni importamos lo que crece cerca: cocinamos lo que la tierra ofrece hoy.</p>
+    </div>
+    <div class="cols mt2" style="--c:5fr 7fr">
+      <div class="ph r43"><img src="https://media.base44.com/images/public/6a85b310c654f65b10e0c5c8/9a4bc2d0f_generated_03ae6df1.png" alt="Verduras y hierbas de estación sobre piedra caliza"></div>
+      <div class="sg">
+        <div class="sc"><p class="d"><i>01</i> · Primavera</p><p>Hierbas frescas, espárragos del litoral y quesos de campo. Platos ligeros, de brillo y verdor.</p></div>
+        <div class="sc"><p class="d"><i>02</i> · Verano</p><p>Tomate de huerta, maíz andino y pescados de río. Cocciones breves, producto en su punto.</p></div>
+        <div class="sc"><p class="d"><i>03</i> · Otoño</p><p>Hongos del sur, calabaza y cordero patagónico. Fuego lento, profundidad y grasa justa.</p></div>
+        <div class="sc"><p class="d"><i>04</i> · Invierno</p><p>Raíces, legumbres y cocciones prolongadas. Platos reconfortantes para la mesa larga.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="cocina">
+  <div class="wrap">
+    <div class="cols" style="--c:2fr 1fr;--a:end;margin-bottom:56px">
+      <div>
+        <div class="lab"><i>05</i><b></b><span class="up">Platos de autor</span></div>
+        <h2 class="h2">Tres gestos que definen nuestra mesa.</h2>
+      </div>
+      <p class="t ts">Una selección de platos representativos de cada estación. La carta completa cambia cuatro veces al año y se ofrece al comensal en sala.</p>
+    </div>
+    <div class="g3">
+      <article>
+        <div class="ph r45"><img src="https://media.base44.com/images/public/6a85b310c654f65b10e0c5c8/eddac4aaf_generated_03174bba.png" alt="Cordero de la Patagonia"><span class="tag">Otoño · Invierno</span></div>
+        <div style="display:flex;gap:16px;margin-top:20px"><i style="font-family:Fraunces,serif;color:var(--gold)">01</i><div><h3 style="font-size:24px">Cordero de la Patagonia</h3><p class="t ts mt">Cocción lenta, romero y raíces asadas</p></div></div>
+      </article>
+      <article>
+        <div class="ph r45"><img src="https://media.base44.com/images/public/6a85b310c654f65b10e0c5c8/dcb78f0fb_generated_f61d27db.png" alt="Pacú del litoral"><span class="tag">Primavera · Verano</span></div>
+        <div style="display:flex;gap:16px;margin-top:20px"><i style="font-family:Fraunces,serif;color:var(--gold)">02</i><div><h3 style="font-size:24px">Pacú del litoral</h3><p class="t ts mt">A la parrilla, cítricos y hierbas frescas</p></div></div>
+      </article>
+      <article>
+        <div class="ph r45"><img src="https://media.base44.com/images/public/6a85b310c654f65b10e0c5c8/b73d26ad2_generated_bbfc6615.png" alt="Miel y quinoa"><span class="tag">Todo el año</span></div>
+        <div style="display:flex;gap:16px;margin-top:20px"><i style="font-family:Fraunces,serif;color:var(--gold)">03</i><div><h3 style="font-size:24px">Miel y quinoa</h3><p class="t ts mt">Postre de estación, texturas crujientes</p></div></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="bg">
+  <div class="wrap cols" style="--c:4fr 8fr;--a:start">
+    <div>
+      <div class="lab"><i>06</i><b></b><span class="up">Carta de estación</span></div>
+      <h2 class="h2">Una selección de nuestra carta de invierno.</h2>
+      <p class="t ts mt">La carta completa se ofrece en sala y cambia con cada estación. Los precios se informan al momento de la reserva. Indicamos intensidad con un símbolo de costo orientativo.</p>
+      <p class="up dim mt">$ · $$ · $$$ orientativo</p>
+    </div>
+    <div>
+      <div class="mh"><h3>Entradas</h3><b></b></div>
+      <div class="mi"><div style="flex:1"><p class="d" style="font-size:19px">Espárragos del litoral</p><p class="t ts">Vinagreta de hierbas, huevo de campo y pan de masa madre</p></div><span class="pr">$</span></div>
+      <div class="mi"><div style="flex:1"><p class="d" style="font-size:19px">Hongos del sur</p><p class="t ts">Salteados en su propia agua, queso curado y crostini</p></div><span class="pr">$</span></div>
+      <div class="mi"><div style="flex:1"><p class="d" style="font-size:19px">Ceviche de pacú</p><p class="t ts">Leche de cítricos, batata andina y ají molido</p></div><span class="pr">$$</span></div>
+      <div class="mh" style="margin-top:48px"><h3>Principales</h3><b></b></div>
+      <div class="mi"><div style="flex:1"><p class="d" style="font-size:19px">Cordero patagónico</p><p class="t ts">Cocción lenta, romero, raíces asadas y jugo reducido</p></div><span class="pr">$$$</span></div>
+      <div class="mi"><div style="flex:1"><p class="d" style="font-size:19px">Pacú a la parrilla</p><p class="t ts">Verdes de estación, limón y aceite de oliva mendocino</p></div><span class="pr">$$$</span></div>
+      <div class="mi"><div style="flex:1"><p class="d" style="font-size:19px">Maíz andino cremoso</p><p class="t ts">Queso de cabra, ciboulette y crujiente de quinoa</p></div><span class="pr">$$</span></div>
+      <div class="mi"><div style="flex:1"><p class="d" style="font-size:19px">Ravioles de calabaza</p><p class="t ts">Manteca noisette, salvia y parmesano curado</p></div><span class="pr">$$</span></div>
+      <div class="mh" style="margin-top:48px"><h3>Postres</h3><b></b></div>
+      <div class="mi"><div style="flex:1"><p class="d" style="font-size:19px">Miel y quinoa</p><p class="t ts">Texturas crujientes, helado de miel de monte</p></div><span class="pr">$</span></div>
+      <div class="mi"><div style="flex:1"><p class="d" style="font-size:19px">Dulce de leche cremoso</p><p class="t ts">Bizcocho de maíz y crocante de almendras</p></div><span class="pr">$</span></div>
+      <div class="mi"><div style="flex:1"><p class="d" style="font-size:19px">Frutas asadas</p><p class="t ts">Peras al horno, especias y miel de monte</p></div><span class="pr">$</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="espacios">
+  <div class="wrap">
+    <div class="lab"><i>07</i><b></b><span class="up">El interior</span></div>
+    <div class="ph r169">
+      <img src="https://media.base44.com/images/public/6a85b310c654f65b10e0c5c8/f00dbba7a_generated_1c7438b4.png" alt="Sala principal del restaurante Caliza Sur">
+      <div class="ov"></div>
+      <p class="ovc">La sala principal, de techos altos y luz que cambia con el día.</p>
+    </div>
+    <div class="g3 mt2 t">
+      <p>La sala principal conserva los muros de travertino originales y un cielorraso de casi cinco metros. La luz cenital del patio interior entra tamizada durante el día y, de noche, cede el protagonismo a lámparas escultóricas de bronce.</p>
+      <p>Las mesas se disponen con generosa distancia entre sí. No buscamos el lleno: buscamos el silencio conversable, donde cada comensal pueda oír su propia mesa sin que la del lado se imponga.</p>
+      <p>La carpintería, la vajilla de cerámica artesanal y los manteles de lino natural fueron diseñados o seleccionados junto a talleres porteños, en una paleta de marfil, piedra y oliva que recorre toda la casa.</p>
+    </div>
+  </div>
+</section>
+
+<section class="bg">
+  <div class="wrap cols">
+    <div>
+      <div class="lab"><i>08</i><b></b><span class="up">Salones privados</span></div>
+      <h2 class="h2">Tres salones íntimos para reuniones a puerta cerrada.</h2>
+      <p class="t mt">En el ala norte de la casona, tres salones privados reciben comidas de empresa, celebraciones familiares y cenas discretas. Cada uno con su propio carácter: el de la biblioteca, el del jardín interior y el del cielorraso pintado.</p>
+      <dl class="inf ts mt2">
+        <div><dt>Capacidad por salón</dt><dd>8 a 24 comensales</dd></div>
+        <div><dt>Menú degustación privado</dt><dd>A coordinar con anticipación</dd></div>
+        <div><dt>Servicio</dt><dd>Maitre y mozo dedicados</dd></div>
+      </dl>
+    </div>
+    <div class="ph r43"><img src="https://media.base44.com/images/public/6a85b310c654f65b10e0c5c8/3e0abe119_generated_80050f03.png" alt="Salón privado con mesa larga y luz escultórica"></div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="lab"><i>09</i><b></b><span class="up">Patio y terraza</span></div>
+    <div class="ph r169"><img src="https://media.base44.com/images/public/6a85b310c654f65b10e0c5c8/04d77449b_generated_0aed9d39.png" alt="Terraza-jardín del restaurante con vegetación y piedra"></div>
+    <div class="cols mt2" style="--c:1fr 1fr">
+      <h2 class="h3">Un patio-jardín que prolonga la mesa hacia el cielo de Buenos Aires.</h2>
+      <div>
+        <p class="t">El patio interior reúne especies autóctonas, piedra y una parrilla de obra donde se cocinan las verduras de estación. En primavera y verano se sirve al aire libre; en invierno, el vidrio lo convierte en un invernadero sereno.</p>
+        <p class="t mt">Es el rincón más querido de la casa: donde el ritmo se detiene y la conversación se alarga sin prisa, bajo la luz tamizada de las enredaderas.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="galeria" class="dk">
+  <div class="wrap">
+    <div class="lab"><i>10</i><b></b><span class="up">Galería</span></div>
+    <h2 class="h2" style="max-width:672px;margin-bottom:56px">Detalles de una casa que se vive despacio.</h2>
+    <div class="g3">
+      <figure class="ph r34"><img src="https://media.base44.com/images/public/6a85b310c654f65b10e0c5c8/e234279c0_generated_c0d1f25f.png" alt="Escalera escultórica y corredor de piedra"><figcaption class="cap">La circulación</figcaption></figure>
+      <figure class="ph r34" style="margin-top:0"><img src="https://media.base44.com/images/public/6a85b310c654f65b10e0c5c8/f2b64d732_generated_63944092.png" alt="Detalle de mesa con lino, cerámica y pan"><figcaption class="cap">El servicio</figcaption></figure>
+      <figure class="ph r34"><img src="https://media.base44.com/images/public/6a85b310c654f65b10e0c5c8/065d73e32_generated_553e7e8d.png" alt="Manos del chef preparando un plato"><figcaption class="cap">El oficio</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section id="casino">
+  <div class="wrap cols">
+    <div class="ph r1610"><img src="https://media.base44.com/images/public/6a85b310c654f65b10e0c5c8/cbecb6d93_generated_2ac4c27f.png" alt="Interior del casino físico Salón Caliza"></div>
+    <div>
+      <div class="lab"><i>11</i><b></b><span class="up">La casa de juego</span></div>
+      <h2 class="h2">Salón Caliza, un casino físico anexo a la casa.</h2>
+      <p class="t mt">En el ala este de la propiedad, separado de la sala del restaurante, funciona el Salón Caliza: un casino físico y presencial, con ambiente propio, salones de juego de mesa y áreas de descanso. Es un espacio concebido como una extensión serena de la hospitalidad de la casa, no como su propósito.</p>
+      <p class="t mt">El acceso es exclusivo para personas mayores de 18 años y se gestiona con discreción. No se ofrecen promociones ni incentivos de juego: invitamos a disfrutar del entorno con moderación y dentro de los límites personales de cada visitante.</p>
+      <div class="g3 mt2" style="gap:24px">
+        <div class="bl"><li><p class="d" style="font-size:18px">Ambiente sereno</p><p class="ts dim mt">Salones de juego con tratamiento acústico, luz cálida y distancia entre mesas.</p></li></div>
+        <div class="bl"><li><p class="d" style="font-size:18px">Juego responsable</p><p class="ts dim mt">Información clara, límites personales y acceso exclusivo para mayores de 18 años.</p></li></div>
+        <div class="bl"><li><p class="d" style="font-size:18px">Servicio dedicado</p><p class="ts dim mt">Anfitriones de sala que acompañan la experiencia con discreción y profesionalismo.</p></li></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="dk2">
+  <div class="wrap cols" style="--c:5fr 7fr;--a:start">
+    <div>
+      <p class="up" style="color:var(--gold)">Juego responsable · +18</p>
+      <h2 class="h3 mt">El juego es una forma de recreación, no una manera de obtener ingresos.</h2>
+    </div>
+    <div class="t">
+      <p>El Salón Caliza es un casino físico destinado exclusivamente a personas mayores de 18 años. Promovemos un juego moderado, consciente y dentro de los límites personales de cada visitante.</p>
+      <p class="mt">Si el juego deja de ser una forma de entretenimiento y se vuelve difícil de controlar, alentamos pedir ayuda profesional. En Argentina puede contactarse con líneas de asistencia en juego responsable y con profesionales de la salud especializados en conductas adictivas.</p>
+      <ul class="bl ts mt2" style="grid-template-columns:1fr 1fr;color:#f5f2eab3">
+        <li>Establecé límites de tiempo y de gasto</li>
+        <li>Jugá solo lo que podés perder</li>
+        <li>No busques recuperar lo perdido</li>
+        <li>Tomá pausas frecuentes</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="visita" class="bg">
+  <div class="wrap cols" style="--c:5fr 7fr;--a:start">
+    <div>
+      <div class="lab"><i>12</i><b></b><span class="up">Visita</span></div>
+      <h2 class="h2">Encontranos en el corazón de Recoleta.</h2>
+      <p class="t mt">Una casona de travertino de 1912, restaurada y abierta como restaurante en 1998. Lo esperamos en sala, en el patio-jardín o en los salones privados.</p>
+      <dl class="inf mt2">
+        <div><dt>Dirección</dt><dd>Av. Alvear 1850, Recoleta, CABA</dd></div>
+        <div><dt>Teléfono</dt><dd>+54 11 4800 1850</dd></div>
+        <div><dt>Correo</dt><dd>reservas@calizasur.com.ar</dd></div>
+        <div><dt>Horario</dt><dd>Mar a dom · 20:00 a 00:30 hs</dd></div>
+      </dl>
+    </div>
+    <div class="frm">
+      <p class="d" style="font-size:26px;margin-bottom:16px">Solicitá tu reserva</p>
+      <form onsubmit="event.preventDefault();alert('¡Gracias por tu solicitud! Nos pondremos en contacto contigo pronto.');this.reset()">
+        <div class="row2">
+          <div><label>Nombre</label><input type="text" required></div>
+          <div><label>Teléfono</label><input type="tel" required></div>
+        </div>
+        <div class="row2">
+          <div><label>Fecha</label><input type="date" required></div>
+          <div><label>Comensales</label><input type="number" min="1" max="24" required></div>
+        </div>
+        <label>Mensaje</label><textarea rows="3"></textarea>
+        <button class="btn" type="submit">Enviar solicitud</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap cols" style="--c:4fr 8fr;--a:start">
+    <div>
+      <div class="lab"><i>13</i><b></b><span class="up">Preguntas frecuentes</span></div>
+      <h2 class="h3">Lo que suele preguntarse antes de visitarnos.</h2>
+    </div>
+    <div>
+      <details class="faq"><summary>¿Cómo reservo una mesa?</summary><p>Las reservas se gestionan por teléfono o por el formulario de contacto de esta página. Recomendamos reservar con al menos una semana de anticipación, especialmente para viernes y sábados.</p></details>
+      <details class="faq"><summary>¿La carta cambia durante el año?</summary><p>Sí. Renovamos la carta completa al comenzar cada una de las cuatro estaciones, cocinando únicamente lo que el mercado argentino ofrece en su mejor momento.</p></details>
+      <details class="faq"><summary>¿Cuentan con opciones vegetarianas o veganas?</summary><p>Sí. Cada menú de estación incluye platos de origen vegetal y podemos adaptar preparaciones con aviso previo al momento de la reserva.</p></details>
+      <details class="faq"><summary>¿Qué es el Salón Caliza y cómo se accede?</summary><p>Es un casino físico y presencial anexo a la propiedad, separado de la sala del restaurante. El acceso es exclusivo para personas mayores de 18 años, con control de identidad en el ingreso.</p></details>
+      <details class="faq"><summary>¿El casino ofrece promociones o bonos?</summary><p>No. No ofrecemos promociones, bonos ni incentivos de juego. Invitamos a disfrutar del entorno con moderación y dentro de los límites personales de cada visitante.</p></details>
+      <details class="faq"><summary>¿Puedo reservar un salón privado?</summary><p>Sí. Contamos con tres salones privados para grupos de 8 a 24 comensales, con menú a coordinar y servicio dedicado. Solicitalo por el formulario de contacto.</p></details>
+      <details class="faq"><summary>¿Dónde se ubica el restaurante?</summary><p>En Av. Alvear 1850, barrio de Recoleta, Ciudad de Buenos Aires, dentro de una casona de travertino restaurada de 1912.</p></details>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="fg">
+      <div>
+        <p class="d" style="font-size:30px;color:var(--cr)">Caliza <em style="font-weight:300">Sur</em></p>
+        <p class="ts mt" style="color:#f5f2eab3;max-width:380px">Restaurante & Casa de Juego. Cocina argentina contemporánea de estación en una casona de piedra restaurada del barrio de Recoleta, Buenos Aires.</p>
+        <p class="up mt" style="color:#f5f2ea99">Av. Alvear 1850 · Recoleta · CABA</p>
+      </div>
+      <div>
+        <h4>Secciones</h4>
+        <ul>
+          <li><a href="#filosofia">Filosofía</a></li>
+          <li><a href="#lugar">El lugar</a></li>
+          <li><a href="#chef">El chef</a></li>
+          <li><a href="#cocina">Cocina</a></li>
+          <li><a href="#espacios">Espacios</a></li>
+          <li><a href="#galeria">Galería</a></li>
+          <li><a href="#casino">Casino</a></li>
+          <li><a href="#visita">Visita</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Políticas y cumplimiento</h4>
+        <ul>
+          <li><a href="#">Política de Privacidad</a></li>
+          <li><a href="#">Términos y Condiciones</a></li>
+          <li><a href="#">Política de Cookies</a></li>
+          <li><a href="#">Política de Juego Responsable (+18)</a></li>
+          <li><a href="#">Accesibilidad y Seguridad</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="fb">
+      <p>© 2026 Caliza Sur · Todos los derechos reservados</p>
+      <p>Casino físico · Acceso exclusivo para mayores de 18 años · Juego responsable</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+addEventListener('scroll',()=>{document.getElementById('hd').classList.toggle('sc',scrollY>40)});
+</script>
+</body>
+</html>
